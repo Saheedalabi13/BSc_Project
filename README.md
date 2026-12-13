@@ -27,6 +27,7 @@ Performance Metrics: Bit Error Rate (BER), Signal-to-Noise Ratio (SNR), Received
 Simulation Approach: Monte Carlo-Based Statistical Simulation
 
   Key Findings & Conclusions
+  
 Channel & Fading Behavior: Simulated BPSK performance across AWGN, Rayleigh, and Rician fading channels (K = 5\text{dB}, Doppler frequency = 100\text {Hz} over 0\text{–}20\text{dB} SNR (2\text{dB}$ steps, 1,000,000 bits), confirming that higher distance, path loss, and multipath fading reduce RSS and increase BER.
 
 RSS Coverage & Adaptive Recommendation: Classified coverage into Excellent, Good, Fair, and Poor regions based on RSS to guide adaptive link/receiver selection:
