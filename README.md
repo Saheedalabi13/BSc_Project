@@ -2,7 +2,7 @@ Design and Performance Evaluation of a Point-to-Multipoint Wireless Communicatio
 
 Author: Alabi Saheed Abiola  
 Institution: Faculty of Sciences, National Open University of Nigeria (NOUN)  
-Supervisor: Mr. Amosu M. A.
+Supervisor: Dr. Amosu M. A.
 
 Overview
 Rural and underserved communities in Nigeria face infrastructure, cost, and terrain barriers to reliable broadband access. This research develops a MATLAB-based simulation framework for designing, evaluating, and recommending point-to-multipoint (PtMP) wireless communication configurations under multipath fading conditions.
@@ -24,7 +24,8 @@ Antenna Configuration:	SISO and 2×2 MIMO (Alamouti STBC)
 Rician K-Factor:	5 dB
 Doppler Frequency:	100 Hz
 Performance Metrics: Bit Error Rate (BER), Signal-to-Noise Ratio (SNR), Received Signal Strength (RSS), Coverage Classification
-Simulation Approach: Monte Carlo-Based Statistical Simulation
+Simulation Approach: Monte Carlo-Based Statistical Simulation 
+link to the graphs(https://github.com/Saheedalabi13/BSc_Project/commit/ea56deb57dc7f3774452c2309a2d2f1ccc4b84a3)
 
   Key Findings & Conclusions
   
