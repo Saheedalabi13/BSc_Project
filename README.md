@@ -3,7 +3,8 @@ Design and Performance Evaluation of a Point-to-Multipoint Wireless Communicatio
 Author: Alabi Saheed Abiola  
 Institution: Faculty of Sciences, National Open University of Nigeria (NOUN)  
 Supervisor: Dr. Amosu M. A.
-Abstract: Saheed_Alabi_BSc_Project.pdf
+
+Abstract: https://github.com/Saheedalabi13/BSc_Project
 
 Overview
 Rural and underserved communities in Nigeria face infrastructure, cost, and terrain barriers to reliable broadband access. This research develops a MATLAB-based simulation framework for designing, evaluating, and recommending point-to-multipoint (PtMP) wireless communication configurations under multipath fading conditions.
